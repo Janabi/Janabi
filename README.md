@@ -1,4 +1,4 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Abdulrahman AlJanabi
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Abdulrahman Al-Janabi
 =============================================================================================================================================
 
 Senior Software Engineer
@@ -6,7 +6,7 @@ Senior Software Engineer
 
 Senior Software Engineer with solid experience building reliable, scalable software. Skilled in designing systems, writing clean code, and solving complex problems. Enjoys working with teams, improving processes, and delivering high-quality products.
 
-* 🌍  I'm based in Amman, Jordan
+* 🌍  I'm based in Calgary, AB
 * ✉️  You can contact me at [aaljanabi@rocketmail.com](mailto:aaljanabi@rocketmail.com)
 * 👥  I'm looking to collaborate on Any interesting software project.
 
